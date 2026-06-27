@@ -1,0 +1,1 @@
+- [Next.js 스타터 킷 프로젝트 패턴](project_nextjs_starter_patterns.md) — Tailwind v4/shadcn/next-themes/react-hook-form 스택 구성, Geist 폰트 미사용 이슈 등
